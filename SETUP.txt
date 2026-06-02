@@ -1,0 +1,34 @@
+HemoLink MERN — matches https://hemo-link-hub.lovable.app
+
+1) MongoDB Atlas: whitelist your IP, set server/.env (see server/.env.example)
+
+2) Install:
+   npm install
+   npm run install:all
+
+3) Seed demo users + sample data (run once):
+   npm run seed --prefix server
+
+   Admin: sushant@gmail.com / sushant
+   Blood Bank (Arpan blood bank): sangram@gmail.com / sangram
+   Hospital (Apple Hospital): shraddha@gmail.com / shraddha
+
+4) Start:
+   npm run dev
+
+   On this PC:
+   UI: http://localhost:5173
+   API: http://localhost:5000
+
+   On phone / another device (same Wi‑Fi):
+   - Find this PC's IP: run `ipconfig` in PowerShell, use IPv4 (e.g. 192.168.1.42)
+   - Open http://YOUR_PC_IP:5173 in the other device's browser
+   - Do NOT use localhost on other devices — that means the phone itself, not your PC
+   - Allow Node.js through Windows Firewall if prompted (ports 5173 and 5000)
+   - MongoDB Atlas must allow this PC's public IP (not the phone's)
+
+Role-based navigation (like Lovable):
+- Hospital Staff: Dashboard, Inventory (view), Requests (create), Hospitals, Patients, Reports
+- Blood Bank Staff: Dashboard, Inventory, Requests (approve), Donors, Blood Banks, Reports
+- Admin: view all data + manage Hospitals & Blood Banks (add/edit/delete) + User Roles
+  (Admin cannot add/edit patients, donors, inventory units, or blood requests)

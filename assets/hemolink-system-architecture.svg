@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1180" viewBox="0 0 1400 1180">
+  <rect width="1400" height="1180" fill="#ffffff"/>
+  <text x="700" y="42" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#000000">HEMOLINK - SYSTEM ARCHITECTURE (MERN)</text>
+
+  <rect x="40" y="70" width="520" height="720" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="300" y="100" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#000000">FRONTEND (React 18 + Vite)</text>
+  <text x="300" y="122" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">Port 5173 - Tailwind - sessionStorage JWT (per tab)</text>
+  <line x1="60" y1="135" x2="540" y2="135" stroke="#000000" stroke-width="1"/>
+  <text x="60" y="162" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- Auth: Sign in / Register (Hospital or Blood Bank)</text>
+  <text x="60" y="188" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- Home Dashboard (stats, charts, activity)</text>
+  <text x="60" y="214" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- Blood Inventory</text>
+  <text x="60" y="240" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- Blood Requests</text>
+  <text x="60" y="266" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- Hospitals (+ Registered date column)</text>
+  <text x="60" y="292" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- Patients</text>
+  <text x="60" y="318" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- Donors</text>
+  <text x="60" y="344" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- Blood Banks (+ Registered date column)</text>
+  <text x="60" y="370" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- Reports and Analytics</text>
+  <text x="60" y="396" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- User Roles (Admin only)</text>
+  <line x1="60" y1="415" x2="540" y2="415" stroke="#000000" stroke-width="1"/>
+  <text x="60" y="442" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#000000">Shared modules:</text>
+  <text x="60" y="464" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">AuthContext, api.js, authStorage.js, permissions.js</text>
+  <text x="60" y="490" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">Dev: Vite proxies /api to 127.0.0.1:5000</text>
+  <text x="60" y="512" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">LAN: http://PC_IP:5173 on other devices</text>
+
+  <rect x="60" y="540" width="480" height="230" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="300" y="565" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#000000">USER ROLES</text>
+  <text x="75" y="592" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">Admin: CRUD hospitals and blood banks; view all; manage user roles</text>
+  <text x="75" y="618" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">Hospital Staff: own hospital, patients, requests</text>
+  <text x="75" y="644" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">Blood Bank Staff: own bank, inventory, matching requests, own donors</text>
+
+  <rect x="600" y="70" width="760" height="720" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="980" y="100" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#000000">BACKEND (Node.js + Express + JWT)</text>
+  <text x="980" y="122" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">Port 5000 - bcrypt - Mongoose - scope.js (tenant filters)</text>
+  <line x1="620" y1="135" x2="1340" y2="135" stroke="#000000" stroke-width="1"/>
+
+  <text x="630" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">POST   /api/auth/register</text>
+  <text x="630" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">POST   /api/auth/login  (returns JWT)</text>
+  <text x="630" y="202" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">GET    /api/auth/me</text>
+  <text x="630" y="222" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">GET    /api/dashboard/overview</text>
+  <text x="630" y="242" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">GET|POST|DELETE   /api/inventory</text>
+  <text x="630" y="262" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">GET|POST   /api/requests</text>
+  <text x="630" y="282" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">PATCH   /api/requests/:id/status</text>
+  <text x="630" y="302" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">GET|POST|PUT|DELETE   /api/hospitals</text>
+  <text x="630" y="322" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">GET|POST|PUT|DELETE   /api/patients</text>
+  <text x="630" y="342" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">GET|POST|PUT|DELETE   /api/donors</text>
+  <text x="630" y="362" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">GET|POST|PUT|DELETE   /api/blood-banks</text>
+  <text x="630" y="382" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">GET    /api/reports/analytics</text>
+  <text x="630" y="402" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">GET    /api/users</text>
+  <text x="630" y="422" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">PATCH   /api/users/:id/role</text>
+
+  <line x1="620" y1="440" x2="1340" y2="440" stroke="#000000" stroke-width="1"/>
+  <text x="630" y="465" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#000000">Middleware:</text>
+  <text x="630" y="487" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">requireAuth() - loadUserContext() - role-based data filters</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#000000"/>
+    </marker>
+  </defs>
+  <line x1="560" y1="160" x2="600" y2="160" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="560" y1="200" x2="600" y2="200" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="560" y1="280" x2="600" y2="280" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="560" y1="360" x2="600" y2="360" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="565" y="150" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#000000">HTTP</text>
+  <text x="565" y="270" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#000000">HTTP</text>
+
+  <line x1="980" y1="790" x2="980" y2="830" stroke="#000000" stroke-width="1.5" stroke-dasharray="6,4"/>
+
+  <rect x="500" y="830" width="400" height="300" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="700" y="862" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#000000">DATABASE (MongoDB Atlas)</text>
+  <line x1="520" y1="875" x2="880" y2="875" stroke="#000000" stroke-width="1"/>
+  <text x="520" y="902" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- users (role, hospitalId, bloodBankId)</text>
+  <text x="520" y="928" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- hospitals (createdAt = registered date)</text>
+  <text x="520" y="954" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- bloodbanks (createdAt = registered date)</text>
+  <text x="520" y="980" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- patients (hospitalId)</text>
+  <text x="520" y="1006" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- donors (createdBy)</text>
+  <text x="520" y="1032" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- bloodunits (bloodBankId, bankName)</text>
+  <text x="520" y="1058" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000000">- bloodrequests (hospitalId, bankName, status)</text>
+  <text x="700" y="1105" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#000000">Mongoose ODM - Express connects to Atlas only</text>
+</svg>

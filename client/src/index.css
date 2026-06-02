@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  @apply bg-page-gradient text-ink antialiased;
+}
+
+@layer components {
+  .input-field {
+    @apply w-full rounded-xl border border-brand-glow/80 bg-white px-3 py-2.5 text-sm text-ink outline-none transition placeholder:text-ink-muted/60 focus:border-brand focus:ring-2 focus:ring-brand/25;
+  }
+  .table-head {
+    @apply border-b border-brand-muted bg-gradient-to-r from-brand-muted/80 to-amber-50/80 text-xs font-bold uppercase tracking-wide text-ink-muted;
+  }
+}
